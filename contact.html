@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact — Clean Water & Sanitation Information Center</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banner">
+      <img src="images/banner.jpg" alt="">
+    </div>
+    <section>
+      <h2>Get in touch</h2>
+      <p>If you have a question, suggestion, or want to contribute tips, use the form below or contact us directly.</p>
+
+    
+      <form id="contactForm" method="post" action="#">
+        <label for="name">Full name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone (optional):</label><br>
+        <input type="tel" id="phone" name="phone"  placeholder="+256 700 000000"><br><br>
+
+        <label for="message">Message / Tip:</label><br>
+        <textarea id="message" name="message" rows="6" required></textarea><br><br>
+
+        
+          <legend>How would you like us to follow up?</legend>
+          <label><input type="checkbox" name="followup" value="email" checked> Email</label><br>
+          <label><input type="checkbox" name="followup" value="phone"> Phone</label><br>
+        <br>
+
+        <button type="submit">Send message</button>
+      </form>
+
+      <p>Or reach us directly:</p>
+      <ul>
+        <li>Email: <a href="mailto:info@cleanwater.org">info@cleanwater.org</a></li>
+        <li>Phone: <a href="tel:+256700000000">+256 700 000000</a></li>
+        <li>Twitter: <a href="https://twitter.com/cleanwater" target="_blank" rel="noopener">twitter.com/cleanwater</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Survey</h2>
+      
+      <form>
+        <p>Do you currently practice water-saving habits at home?</p>
+        <label><input type="radio" name="practice" value="always" required> Always</label><br>
+        <label><input type="radio" name="practice" value="sometimes"> Sometimes</label><br>
+        <label><input type="radio" name="practice" value="never"> Never</label><br><br>
+
+        <button type="submit">Submit response</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Privacy: We use submissions only to improve guidance and community outreach.</p>
+    <p><a href="index.html">Back to Home</a></p>
+     <p>Connect with us:
+      <a href="mailto:info@cleanwater.org">Email</a> |
+      <a href="tel:+256700000000">Phone</a> |
+      <a href="https://twitter.com/cleanwater" target="_blank" rel="noopener">Twitter</a> |
+      <a href="https://facebook.com/cleanwater" target="_blank" rel="noopener">Facebook</a>
+    </p>
+    <p>&copy; Clean Water & Sanitation Information Center All rights. reserved.</p>
+  </footer>
+</body>
+</html>
